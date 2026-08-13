@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Diet Coke | Just For The Taste Of It</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    
+    <!-- Google Fonts & Material Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#e50000",
+              "background-light": "#f8f9fa",
+              "background-dark": "#0a0f1a",
+              "accent": "#000000",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0",
+            },
+          },
+        },
+      };
+    </script>
+    
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-background-dark text-gray-100 antialiased overflow-x-hidden">
+    <!-- PRELOADER SCREEN -->
+    <div id="preloader" class="preloader">
+      <div class="preloader-content">
+        <div class="brand-logo">
+          <span class="brand-diet">DIET</span>
+          <span class="brand-coke">Coke</span>
+        </div>
+        <div class="fizz-animation">
+          <div class="bubble b1"></div>
+          <div class="bubble b2"></div>
+          <div class="bubble b3"></div>
+        </div>
+        <p class="loader-title">LOADING REFRESHING EXPERIENCE</p>
+        <div class="progress-bar-container">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <div class="loader-stats">
+          <span id="loader-percent">0%</span>
+          <span id="loader-count">0 / 233 FRAMES</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSPARENT GLASSMORPHISM NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#sequence-section" class="nav-logo">
+          <span class="logo-red-dot"></span>
+          <span class="logo-text">DIET COKE</span>
+        </a>
+        
+        <nav class="nav-menu" id="nav-menu">
+          <a href="#sequence-section" class="nav-link active" data-scroll="sequence-section">Animation</a>
+          <a href="#features-section" class="nav-link" data-scroll="features-section">Features</a>
+          <a href="#vibe-section" class="nav-link" data-scroll="vibe-section">Vibe</a>
+          <a href="#nutrition-section" class="nav-link" data-scroll="nutrition-section">Nutrition</a>
+          <a href="#locate-section" class="nav-link" data-scroll="locate-section">Locate</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#locate-section" class="btn-shop" data-scroll="locate-section">Shop Now</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 233 FRAME STICKY SCROLL ANIMATION SECTION -->
+    <main id="sequence-section" class="sequence-section">
+      <div class="sticky-wrapper">
+        <canvas id="coke-canvas"></canvas>
+
+        <!-- FLOATING FRAME COUNTER BADGE -->
+        <div class="frame-counter-badge" id="frame-counter-badge">
+          <span id="frame-num">FRAME 001</span>
+          <span class="divider">/</span>
+          <span>233</span>
+        </div>
+
+        <!-- INITIAL SCROLL PROMPT -->
+        <div class="initial-scroll-prompt" id="initial-scroll-prompt">
+          <span class="prompt-badge"><span class="pulse-dot"></span> 233 FRAME LIQUID EXPLOSION</span>
+          <h1 class="prompt-title">DIET COKE</h1>
+          <p class="prompt-sub">SCROLL DOWN TO CONTROL THE LIQUID SPLASH</p>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- STITCH DESIGN SECTIONS -->
+
+    <!-- SECTION 1: UNCOMPROMISINGLY REFRESHING -->
+    <section id="features-section" class="py-32 bg-gray-950 skewed-bg relative z-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-4xl mx-auto mb-20">
+          <h2 class="text-5xl md:text-6xl font-black uppercase tracking-tighter text-white italic transform -skew-x-6">
+            Uncompromisingly <span class="text-primary">Refreshing</span>
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="flex flex-col items-center text-center p-10 bg-gray-900 border-t-8 border-primary shadow-2xl transform hover:-translate-y-4 transition-transform duration-300">
+            <div class="w-24 h-24 flex items-center justify-center bg-white rounded-none shadow-lg mb-8 transform rotate-45">
+              <span class="material-icons text-5xl text-primary transform -rotate-45">do_not_disturb</span>
+            </div>
+            <h3 class="text-3xl font-black mb-4 text-white uppercase italic">Zero Sugar</h3>
+            <p class="text-lg text-gray-400 font-medium">All the satisfaction, none of the sugar. A guilt-free way to enjoy your favorite beverage.</p>
+          </div>
+          <div class="flex flex-col items-center text-center p-10 bg-gray-900 border-t-8 border-black shadow-2xl transform hover:-translate-y-4 transition-transform duration-300 md:-translate-y-8">
+            <div class="w-24 h-24 flex items-center justify-center bg-primary rounded-none shadow-lg mb-8 transform rotate-45">
+              <span class="material-icons text-5xl text-white transform -rotate-45">monitor_weight</span>
+            </div>
+            <h3 class="text-3xl font-black mb-4 text-white uppercase italic">Zero Calories</h3>
+            <p class="text-lg text-gray-400 font-medium">Perfectly crafted to deliver maximum flavor without adding a single calorie to your day.</p>
+          </div>
+          <div class="flex flex-col items-center text-center p-10 bg-gray-900 border-t-8 border-primary shadow-2xl transform hover:-translate-y-4 transition-transform duration-300">
+            <div class="w-24 h-24 flex items-center justify-center bg-white rounded-none shadow-lg mb-8 transform rotate-45">
+              <span class="material-icons text-5xl text-primary transform -rotate-45">ac_unit</span>
+            </div>
+            <h3 class="text-3xl font-black mb-4 text-white uppercase italic">Iconic Taste</h3>
+            <p class="text-lg text-gray-400 font-medium">That unmistakable, bold flavor that invigorates your senses with every sip.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: YOUR BREAK. YOUR VIBE. -->
+    <section id="vibe-section" class="relative py-40 bg-black overflow-hidden skewed-bg-reverse -mt-12 z-30">
+      <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-primary mix-blend-multiply opacity-50"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&q=80')] bg-cover bg-center opacity-60 scale-110 transform -rotate-3"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-transparent"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl text-white transform -skew-x-6">
+          <h2 class="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-6 leading-none italic">
+            YOUR BREAK.<br/>
+            <span class="text-primary bg-white px-4 py-2 inline-block transform skew-x-6 mt-4">YOUR VIBE.</span>
+          </h2>
+          <p class="text-2xl md:text-3xl text-gray-200 font-bold mb-10 border-l-4 border-primary pl-6">
+            Whether you're conquering the workday or winding down, an ice-cold Diet Coke is the ultimate refresh button for your afternoon.
+          </p>
+          <button class="bg-white text-black px-10 py-5 text-xl font-black uppercase tracking-widest hover:bg-primary hover:text-white transition-colors shadow-[8px_8px_0px_rgba(229,0,0,1)] transform -skew-x-6">
+            Discover More
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: NUTRITION FACTS -->
+    <section id="nutrition-section" class="py-32 bg-gray-900 relative -mt-10 z-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gray-800 shadow-[20px_20px_0px_rgba(229,0,0,1)] border-4 border-white overflow-hidden transform -skew-x-2">
+          <div class="px-8 py-10 sm:p-12 border-b-4 border-white bg-gray-900">
+            <h2 class="text-5xl font-black uppercase text-center text-white italic tracking-tighter">Nutrition Facts</h2>
+            <p class="text-center text-primary mt-2 font-bold text-lg uppercase tracking-widest">Serving Size: 1 Can (12 fl oz)</p>
+          </div>
+          <div class="px-8 py-10 sm:px-12 bg-gray-900">
+            <dl class="space-y-6 transform skew-x-2">
+              <div class="flex justify-between items-center py-4 border-b-8 border-white">
+                <dt class="text-3xl font-black text-white uppercase">Calories</dt>
+                <dd class="text-6xl font-black text-primary">0</dd>
+              </div>
+              <div class="flex justify-between py-4 border-b-2 border-gray-700">
+                <dt class="text-xl font-black text-white uppercase">Total Fat</dt>
+                <dd class="text-xl font-bold text-white">0g <span class="text-primary ml-2">0%</span></dd>
+              </div>
+              <div class="flex justify-between py-4 border-b-2 border-gray-700">
+                <dt class="text-xl font-black text-white uppercase">Sodium</dt>
+                <dd class="text-xl font-bold text-white">40mg <span class="text-primary ml-2">2%</span></dd>
+              </div>
+              <div class="flex justify-between py-4 border-b-2 border-gray-700">
+                <dt class="text-xl font-black text-white uppercase">Total Carbohydrate</dt>
+                <dd class="text-xl font-bold text-white">0g <span class="text-primary ml-2">0%</span></dd>
+              </div>
+              <div class="flex justify-between py-4 border-b-2 border-gray-700 pl-6 border-l-4 border-primary">
+                <dt class="text-lg font-bold text-gray-300">Total Sugars</dt>
+                <dd class="text-lg font-bold text-white">0g</dd>
+              </div>
+              <div class="flex justify-between py-4 border-b-4 border-white">
+                <dt class="text-xl font-black text-white uppercase">Protein</dt>
+                <dd class="text-xl font-bold text-white">0g</dd>
+              </div>
+            </dl>
+            <div class="mt-8 text-sm font-bold text-gray-400 uppercase tracking-wider">
+              <p>* The % Daily Value (DV) tells you how much a nutrient in a serving of food contributes to a daily diet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: WHERE TO BUY -->
+    <section id="locate-section" class="py-32 bg-gray-950 border-t-8 border-primary skewed-bg relative -mt-10 z-30">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <span class="material-icons text-7xl text-primary mb-6 transform -rotate-12 inline-block">location_on</span>
+        <h2 class="text-6xl font-black uppercase mb-6 text-white tracking-tighter italic transform -skew-x-6">Where to Buy</h2>
+        <p class="text-2xl text-gray-300 mb-12 max-w-2xl mx-auto font-bold">
+          Craving that crisp taste? Find Diet Coke at a retailer near you or order online for delivery.
+        </p>
+        <form class="max-w-2xl mx-auto transform -skew-x-6" onsubmit="event.preventDefault();">
+          <div class="relative flex items-center shadow-[10px_10px_0px_rgba(229,0,0,0.5)]">
+            <input class="w-full px-8 py-6 border-4 border-black bg-gray-900 text-white text-2xl font-bold focus:ring-0 focus:border-primary placeholder-gray-400 uppercase" placeholder="Enter Zip Code or City" type="text"/>
+            <button class="absolute right-3 bg-primary text-white p-4 hover:bg-black transition-colors" type="submit">
+              <span class="material-icons text-3xl">search</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SECTION 5: STAY REFRESHING (NEWSLETTER) -->
+    <section id="subscribe-section" class="py-32 bg-primary text-white relative border-t-8 border-black">
+      <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImEiIHdpZHRoPSI0MCIgaGVpZ4dHSI0MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTTAgNDBoNDBWMEgwem0yMCAyMGwyMC0yME0yMCAyMEwwIDBtbTAgMjBMMCAyMG0yMCAwbTIwLTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLW9wYWNpdHk9IjAuMSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNhKSIvPjwvc3ZnPg==')] opacity-20"></div>
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <h2 class="text-6xl sm:text-8xl font-black uppercase mb-8 tracking-tighter italic transform -skew-x-6 drop-shadow-[4px_4px_0px_rgba(0,0,0,1)]">STAY REFRESHING</h2>
+        <p class="text-2xl text-white mb-12 font-bold max-w-2xl mx-auto bg-black p-4 transform skew-x-3 inline-block">
+          Sign up to get the latest news, exclusive offers, and more delivered straight to your inbox.
+        </p>
+        <form class="max-w-3xl mx-auto flex flex-col sm:flex-row gap-0 shadow-[15px_15px_0px_rgba(0,0,0,1)] transform -skew-x-6" onsubmit="event.preventDefault();">
+          <input class="flex-grow px-8 py-6 border-4 border-black text-gray-900 text-xl font-bold placeholder-gray-500 focus:ring-0 focus:outline-none uppercase" placeholder="Email Address" required="" type="email"/>
+          <button class="bg-black text-white px-12 py-6 text-xl font-black uppercase tracking-widest hover:bg-gray-900 transition-colors border-4 border-black sm:border-l-0" type="submit">
+            Subscribe
+          </button>
+        </form>
+        <p class="mt-8 text-sm text-black font-black uppercase tracking-widest bg-white/80 inline-block px-4 py-2 transform skew-x-3">
+          By subscribing, you agree to our Terms of Service and Privacy Policy.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FOOTER -->
+    <footer class="bg-black text-white py-16 border-t-8 border-primary">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="text-4xl font-black tracking-tighter mb-8 md:mb-0 italic transform -skew-x-12">
+            <span class="text-primary">DIET</span> COKE
+          </div>
+          <div class="flex flex-wrap justify-center gap-8 text-base font-bold uppercase tracking-widest text-gray-400">
+            <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            <a class="hover:text-primary transition-colors" href="#">Terms of Use</a>
+            <a class="hover:text-primary transition-colors" href="#">Contact Us</a>
+          </div>
+        </div>
+        <div class="mt-12 border-t-2 border-gray-800 pt-8 text-center text-sm font-bold tracking-widest text-gray-600 uppercase">
+          © 2026 The Coca-Cola Company. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
